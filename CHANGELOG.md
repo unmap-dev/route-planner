@@ -1,5 +1,15 @@
 # @unmap/app-route-planner
 
+## 0.0.28
+
+### Patch Changes
+
+- Updated dependencies [015a285]
+  - @unmap/sdk@0.40.0
+  - @unmap/maps@0.40.0
+  - @unmap/geocoding@0.40.0
+  - @unmap/routing@0.40.0
+
 ## 0.0.27
 
 ### Patch Changes
